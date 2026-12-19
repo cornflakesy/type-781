@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.webp binary
+index.html linguist-generated=true
+Magnet.jsx linguist-vendored=true

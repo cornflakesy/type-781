@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XURUJ.Studio — Branding, web design, 3D and film in Guwahati</title>
+<meta name="description" content="XURUJ is an independent creative studio in Guwahati, Assam. Aniket and Nikhil build brand identities, websites, 3D product visuals and films.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"XURUJ.Studio","alternateName":"XURUJ","address":{"@type":"PostalAddress","addressLocality":"Guwahati","addressRegion":"Assam","addressCountry":"IN"},"founder":[{"@type":"Person","name":"Aniket"},{"@type":"Person","name":"Nikhil"}],"knowsAbout":["Brand identity","Website development","3D product visualization","Video production"]}</script>
+<link href="style.css" rel="stylesheet">
+</head>
+<body id="top">
+<div id="introScreen" hidden>
+ {{logo}}
+ <button type="button" id="skip">Skip intro ↗</button>
+</div>
+<script>
+const introLayer=document.getElementById('introScreen');
+function skipIntro(){introLayer.hidden=true;clearTimeout(window.introFallback);document.body.classList.add('entered')}
+document.getElementById('skip').onclick=skipIntro
+document.addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='Tab')skipIntro()})
+try{if(!sessionStorage.getItem('xuruj-concept-v1')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  introLayer.hidden=false
+  window.introFallback=setTimeout(skipIntro,4100)
+}}catch{}
+</script>
+<header>
+ <a class="mark" href="#top" aria-label="XURUJ.Studio home">{{logo}}</a>
+ <nav id="links" aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><a href="#faq">FAQs</a></nav>
+ <div class="local"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path id="hands"/></svg>Guwahati <time id="clock"></time></div>
+ <button id="toggle" aria-controls="links" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+</header>
+<main>
+ <div class="hero">
+  <div id="landscape"></div>
+  <div class="intro">
+    <h1 aria-label="XURUJ">{{logo}}</h1>
+    <p>We design brands, build websites <br>and bring products to life in 3D and film.</p>
+    <div id="booking"></div>
+  </div>
+  <div class="place"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22S4 14.4 4 9.6a8 8 0 1 1 16 0C20 14.4 12 22 12 22Z"/><circle cx="12" cy="9.6" r="2.8"/></svg><span>Brahmaputra River<span class="region">, Guwahati</span></span></div>
+ </div>
+
+ <section id="work">
+ <div class="statement appear">
+ <span class="micro">Selected work</span>
+ <h2>From the shelf<br>to the screen.</h2>
+ <p>Explore the packaging, online shop and launch concept for an Assam tea brand.</p>
+ </div>
+ <div id="featured"></div>
+ <div id="studies" class="appear"><div class="studyHead"><h2>Studio studies</h2><p>Three experiments from inside XURUJ.</p></div><div id="gallery"></div></div>
+ </section>
+ <section id="services"><div id="servicesGrid" class="appear"></div></section>
+ <section id="studio">
+ <div class="studioPic"><img id="morning" alt="The Brahmaputra at first light"/></div>
+ <div class="bio appear"><span class="micro">XURUJ.Studio</span><h2>Based in Guwahati.</h2>
+ <p>We’re Aniket and Nikhil. Tell us how your business works in person. We’ll work with you to bring that experience online, from the first sketch to the day you launch.</p></div>
+ </section>
+ <section id="faq"><div class="appear"><span class="micro">FAQs</span><h2>Before we talk.</h2></div><div class="notes">
+ <details open><summary>Can you take my offline business online?</summary><p>Yes. We can start with your existing shop, packaging and customer questions, then build the identity, website, product visuals and launch film around them.</p></details>
+ <details><summary>Can I commission just one service?</summary><p>Yes. Bring us a specific brief for a logo, a site, a 3D visual or a film. If you already have brand guidelines, we can work within them.</p></details>
+ <details><summary>What do I need to get started?</summary><p>Tell us what your business does, who it serves and what a visitor should be able to do online. Bring your plans and questions to our first call.</p></details>
+ <details><summary>How much will my project cost?</summary><p>Scope, production needs and deadlines all affect the estimate. A one-page launch site and an online shop with a product shoot need different budgets. Include a range in your brief if you have one.</p></details>
+ </div></section>
+ <div id="callDialog"></div>
+
+</main>
+<footer id="contact">
+ <div class="outro">
+ <p>Guwahati, Assam &nbsp; · &nbsp; India</p>
+ <h2>What are you building?</h2>
+ <button class="book" id="lastCall">Book a call <span class="flightArrow" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></span></button>
+ </div>
+ <div class="endNav"><span>© XURUJ.Studio</span><div><a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><a href="#faq">FAQs</a><button id="replay">Replay intro</button></div><a href="#top">Back to top ↑</a></div>
+ <a aria-label="XURUJ home" href="#top" class="endMark">{{logo}}</a>
+</footer>
+<div class="dock" id="dock" hidden><a href="#top">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><button id="dockCall">Book a call ↗</button></div>
+<script type="module" src="main.jsx"></script>
+</body></html>
+
+
+

@@ -1,0 +1,17 @@
+{
+  "name": "xuruj-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "suncalc": "1.9.0",
+    "three": "0.187.0"
+  }
+}
